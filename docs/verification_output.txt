@@ -1,0 +1,303 @@
+=== Starting Comprehensive Live Verification for HCIP_Adv_SwitchSec_Lab5 ===
+
+--- 1. Checking DHCP Server Bindings & Gateway Vlan10 (S3) ---
+
+=======================================================
+               NODE: S3 (192.168.56.102:5003)
+=======================================================
+
+>>> Running: show ip interface brief | include Vlan10
+show ip interface brief | include Vlan10
+
+Vlan10                 172.16.10.254   YES manual up                    up      
+
+S3#
+
+S3#
+
+>>> Running: show ip dhcp binding
+show ip dhcp binding
+
+Bindings from all pools not associated with VRF:
+
+IP address      Client-ID/ 		Lease expiration 	Type       State      Interface
+
+		Hardware address/
+
+		User name
+
+172.16.10.1      01aa.bbcc.000a.00       Infinite                Manual     Active     Unknown
+
+172.16.10.2      01aa.bbcc.000b.00       Infinite                Manual     Active     Unknown
+
+S3#
+
+S3#
+
+>>> Running: show running-config interface Vlan10
+show running-config interface Vlan10
+
+Building configuration...
+
+
+
+Current configuration : 132 bytes
+
+!
+
+interface Vlan10
+
+ ip address 172.16.10.254 255.255.255.0
+
+ no ip redirects
+
+ ip local-proxy-arp
+
+ ip route-cache same-interface
+
+end
+
+
+
+S3#
+
+S3#
+
+--- 2. Checking DHCP Snooping, IPSG, Port Security & Port Isolation (S1) ---
+
+=======================================================
+               NODE: S1 (192.168.56.102:5004)
+=======================================================
+
+>>> Running: show ip dhcp snooping binding
+show ip dhcp snooping binding
+
+MacAddress          IpAddress        Lease(sec)  Type           VLAN  Interface
+
+------------------  ---------------  ----------  -------------  ----  --------------------
+
+AA:BB:CC:00:0B:00   172.16.10.2      86285       dhcp-snooping   10    Ethernet0/2
+
+AA:BB:CC:00:0A:00   172.16.10.1      86285       dhcp-snooping   10    Ethernet0/1
+
+Total number of bindings: 2
+
+
+
+S1#
+
+S1#
+
+>>> Running: show ip verify source
+show ip verify source
+
+Interface  Filter-type  Filter-mode  IP-address       Mac-address        Vlan
+
+---------  -----------  -----------  ---------------  -----------------  ----
+
+Et0/1      ip           active       172.16.10.1                         10  
+
+Et0/2      ip           active       172.16.10.2                         10  
+
+S1#
+
+S1#
+
+>>> Running: show port-security interface Ethernet0/2
+show port-security interface Ethernet0/2
+
+Port Security              : Enabled
+
+Port Status                : Secure-up
+
+Violation Mode             : Restrict
+
+Aging Time                 : 0 mins
+
+Aging Type                 : Absolute
+
+SecureStatic Address Aging : Disabled
+
+Maximum MAC Addresses      : 1
+
+Total MAC Addresses        : 1
+
+Configured MAC Addresses   : 0
+
+Sticky MAC Addresses       : 1
+
+Last Source Address:Vlan   : aabb.cc00.0b00:10
+
+Security Violation Count   : 0
+
+
+
+S1#
+
+S1#
+
+>>> Running: show port-security address
+show port-security address
+
+               Secure Mac Address Table
+
+-----------------------------------------------------------------------------
+
+Vlan    Mac Address       Type                          Ports   Remaining Age
+
+                                                                   (mins)    
+
+----    -----------       ----                          -----   -------------
+
+  10    aabb.cc00.0b00    SecureSticky                  Et0/2        -
+
+-----------------------------------------------------------------------------
+
+Total Addresses in System (excluding one mac per port)     : 0
+
+Max Addresses limit in System (excluding one mac per port) : 4096
+
+S1#
+
+S1#
+
+>>> Running: show interfaces Ethernet0/1 switchport | include Protected
+show interfaces Ethernet0/1 switchport | include Protected
+
+Protected: true
+
+S1#
+
+S1#
+
+>>> Running: show interfaces Ethernet0/2 switchport | include Protected
+show interfaces Ethernet0/2 switchport | include Protected
+
+Protected: true
+
+S1#
+
+S1#
+
+--- 3. Checking R1 DHCP IP, Connectivity & Proxy ARP Table ---
+
+=======================================================
+               NODE: R1 (192.168.56.102:5005)
+=======================================================
+
+>>> Running: show ip interface brief | include Ethernet0/0
+show ip interface brief | include Ethernet0/0
+
+Ethernet0/0                172.16.10.1     YES DHCP   up                    up      
+
+R1#
+
+R1#
+
+>>> Running: clear arp-cache
+clear arp-cache
+
+R1#
+
+R1#
+
+>>> Running: ping 172.16.10.254 repeat 3 timeout 1
+ping 172.16.10.254 repeat 3 timeout 1
+
+Type escape sequence to abort.
+
+Sending 3, 100-byte ICMP Echos to 172.16.10.254, timeout is 1 seconds:
+
+...
+
+Success rate is 0 percent (0/3)
+
+R1#
+
+>>> Running: ping 172.16.10.2 repeat 3 timeout 1
+ping 172.16.10.2 repeat 3 timeout 1
+
+Type escape sequence to abort.
+
+Sending 3, 100-byte ICMP Echos to 172.16.10.2, timeout is 1 seconds:
+
+...
+
+Success rate is 0 percent (0/3)
+
+R1#
+
+>>> Running: show ip arp
+show ip arp
+
+Protocol  Address          Age (min)  Hardware Addr   Type   Interface
+
+Internet  172.16.10.1             -   aabb.cc00.0a00  ARPA   Ethernet0/0
+
+Internet  172.16.10.2             0   Incomplete      ARPA   
+
+Internet  172.16.10.254           0   Incomplete      ARPA   
+
+R1#
+
+R1#
+
+--- 4. Checking R2 DHCP IP, Connectivity & Proxy ARP Table ---
+
+=======================================================
+               NODE: R2 (192.168.56.102:5006)
+=======================================================
+
+>>> Running: show ip interface brief | include Ethernet0/0
+show ip interface brief | include Ethernet0/0
+
+Ethernet0/0                172.16.10.2     YES DHCP   up                    up      
+
+R2#
+
+R2#
+
+>>> Running: ping 172.16.10.254 repeat 3 timeout 1
+ping 172.16.10.254 repeat 3 timeout 1
+
+Type escape sequence to abort.
+
+Sending 3, 100-byte ICMP Echos to 172.16.10.254, timeout is 1 seconds:
+
+...
+
+Success rate is 0 percent (0/3)
+
+R2#
+
+>>> Running: ping 172.16.10.1 repeat 3 timeout 1
+ping 172.16.10.1 repeat 3 timeout 1
+
+Type escape sequence to abort.
+
+Sending 3, 100-byte ICMP Echos to 172.16.10.1, timeout is 1 seconds:
+
+...
+
+Success rate is 0 percent (0/3)
+
+R2#
+
+>>> Running: show ip arp
+show ip arp
+
+Protocol  Address          Age (min)  Hardware Addr   Type   Interface
+
+Internet  172.16.10.1             0   Incomplete      ARPA   
+
+Internet  172.16.10.2             -   aabb.cc00.0b00  ARPA   Ethernet0/0
+
+Internet  172.16.10.254           0   Incomplete      ARPA   
+
+R2#
+
+R2#
+
+=======================================================
+      LIVE VERIFICATION EXECUTION COMPLETE
+=======================================================

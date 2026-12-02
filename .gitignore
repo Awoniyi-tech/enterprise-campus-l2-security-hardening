@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+project-files/
+*.bin
+*.image
+*.qcow2
+*.vmdk

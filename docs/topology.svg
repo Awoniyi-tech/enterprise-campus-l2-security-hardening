@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1046" height="648" viewBox="-498 -344 1046 648">
+<rect x="-498.20000000000005" y="-344" width="1046.4" height="648.0" fill="#1b1f27"/>
+<text x="-470.20000000000005" y="-306" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#f8fafc">Enterprise Campus L2 Security Hardening (DHCP Snooping, DAI, Port Security & Isolation)</text><line x1="-470.20000000000005" y1="-294" x2="520.2" y2="-294" stroke="#334155" stroke-width="1.2"/>
+<svg x="-295" y="-5" overflow="visible" width="640" height="265"><rect x="1" y="1" width="638" height="263" fill="#38bdf8" fill-opacity="0.06" stroke="#29b6f6" stroke-width="2" rx="12" ry="12" /></svg>
+<line x1="25.5" y1="-186.0" x2="25.5" y2="-16.0" stroke="#cbd5e1" stroke-width="2.1"/>
+<circle cx="25.5" cy="-151.0" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+<circle cx="25.5" cy="-51.0" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+<line x1="25.5" y1="-16.0" x2="-147.0" y2="172.5" stroke="#cbd5e1" stroke-width="2.1"/>
+<circle cx="1.9" cy="9.8" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+<circle cx="-123.4" cy="146.7" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+<line x1="25.5" y1="-16.0" x2="213.0" y2="172.5" stroke="#cbd5e1" stroke-width="2.1"/>
+<circle cx="50.2" cy="8.8" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+<circle cx="188.3" cy="147.7" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+
+<g transform="translate(-4.5,-207.0)">
+  <polygon points="4,10 56,10 60,18 60,36 0,36 0,18" fill="#1e40af" stroke="#1e3a8a" stroke-width="1"/>
+  <polygon points="4,4 56,4 60,18 0,18" fill="#3b82f6" stroke="#93c5fd" stroke-width="1.1"/>
+  <g stroke="#ffffff" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 9 H34 L30 6 M34 9 L30 12"/>
+    <path d="M48 14 H26 L30 11 M26 14 L30 17"/>
+  </g>
+  <g fill="#93c5fd">
+    <rect x="8" y="23" width="6" height="5" rx="1"/>
+    <rect x="18" y="23" width="6" height="5" rx="1"/>
+    <rect x="28" y="23" width="6" height="5" rx="1"/>
+    <rect x="38" y="23" width="6" height="5" rx="1"/>
+    <rect x="48" y="23" width="5" height="5" rx="1" fill="#4ade80"/>
+  </g>
+</g>
+<text x="25.5" y="-218" text-anchor="middle" style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">S3</text>
+
+<g transform="translate(-4.5,-37.0)">
+  <polygon points="4,10 56,10 60,18 60,36 0,36 0,18" fill="#1e40af" stroke="#1e3a8a" stroke-width="1"/>
+  <polygon points="4,4 56,4 60,18 0,18" fill="#3b82f6" stroke="#93c5fd" stroke-width="1.1"/>
+  <g stroke="#ffffff" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 9 H34 L30 6 M34 9 L30 12"/>
+    <path d="M48 14 H26 L30 11 M26 14 L30 17"/>
+  </g>
+  <g fill="#93c5fd">
+    <rect x="8" y="23" width="6" height="5" rx="1"/>
+    <rect x="18" y="23" width="6" height="5" rx="1"/>
+    <rect x="28" y="23" width="6" height="5" rx="1"/>
+    <rect x="38" y="23" width="6" height="5" rx="1"/>
+    <rect x="48" y="23" width="5" height="5" rx="1" fill="#4ade80"/>
+  </g>
+</g>
+<text x="25.5" y="-48" text-anchor="middle" style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">S1</text>
+
+<g transform="translate(-178.0,150.5)">
+  <ellipse cx="31" cy="33" rx="30" ry="11" fill="#0c4a6e" stroke="#082f49" stroke-width="1"/>
+  <rect x="1" y="13" width="60" height="20" fill="#0369a1"/>
+  <ellipse cx="31" cy="13" rx="30" ry="11" fill="#0ea5e9" stroke="#bae6fd" stroke-width="1.2"/>
+  <g stroke="#ffffff" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 10 L26 10 L23 7 M26 10 L23 13"/>
+    <path d="M46 16 L36 16 L39 13 M36 16 L39 19"/>
+    <path d="M31 5 L31 11 L28 8 M31 11 L34 8"/>
+    <path d="M31 21 L31 15 L28 18 M31 15 L34 18"/>
+  </g>
+</g>
+<text x="-147.0" y="142" text-anchor="middle" style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">R1</text>
+
+<g transform="translate(182.0,150.5)">
+  <ellipse cx="31" cy="33" rx="30" ry="11" fill="#0c4a6e" stroke="#082f49" stroke-width="1"/>
+  <rect x="1" y="13" width="60" height="20" fill="#0369a1"/>
+  <ellipse cx="31" cy="13" rx="30" ry="11" fill="#0ea5e9" stroke="#bae6fd" stroke-width="1.2"/>
+  <g stroke="#ffffff" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 10 L26 10 L23 7 M26 10 L23 13"/>
+    <path d="M46 16 L36 16 L39 13 M36 16 L39 19"/>
+    <path d="M31 5 L31 11 L28 8 M31 11 L34 8"/>
+    <path d="M31 21 L31 15 L28 18 M31 15 L34 18"/>
+  </g>
+</g>
+<text x="213.0" y="142" text-anchor="middle" style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">R2</text>
+<svg x="65" y="-203" overflow="visible" width="240" height="36"><polygon points="0,18 14,12 14,24" fill="#f0c36d" /><rect x="14" y="2" width="224" height="32" rx="3" ry="3" fill="#fff8c5" stroke="#f0c36d" stroke-width="1.5" /><text x="26" y="22" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#e86f51">VLANIF 10  172.16.10.254/24</text></svg>
+<svg x="-110" y="-155" overflow="visible" width="98" height="22"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="6" y="15" font-family="Arial, sans-serif" font-size="10" font-weight="normal" fill="#e2e8f0">GE0/0/1 (e0/1)</text></svg>
+<svg x="-118" y="-70" overflow="visible" width="105" height="22"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="6" y="15" font-family="Arial, sans-serif" font-size="10" font-weight="normal" fill="#e2e8f0">GE0/0/12 (e0/3)</text></svg>
+<svg x="-130" y="12" overflow="visible" width="98" height="22"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="6" y="15" font-family="Arial, sans-serif" font-size="10" font-weight="normal" fill="#e2e8f0">GE0/0/1 (e0/1)</text></svg>
+<svg x="-275" y="95" overflow="visible" width="98" height="22"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="6" y="15" font-family="Arial, sans-serif" font-size="10" font-weight="normal" fill="#e2e8f0">GE0/0/3 (e0/0)</text></svg>
+<svg x="-275" y="113" overflow="visible" width="98" height="22"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="6" y="15" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#7dd3fc">172.16.10.1/24</text></svg>
+<svg x="75" y="12" overflow="visible" width="98" height="22"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="6" y="15" font-family="Arial, sans-serif" font-size="10" font-weight="normal" fill="#e2e8f0">GE0/0/2 (e0/2)</text></svg>
+<svg x="215" y="95" overflow="visible" width="98" height="22"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="6" y="15" font-family="Arial, sans-serif" font-size="10" font-weight="normal" fill="#e2e8f0">GE0/0/4 (e0/0)</text></svg>
+<svg x="215" y="113" overflow="visible" width="98" height="22"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="6" y="15" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#7dd3fc">172.16.10.2/24</text></svg>
+<svg x="-55" y="226" overflow="visible" width="173" height="26"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="6" y="18" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#f27c63">Port isolation group</text></svg>
+</svg>
